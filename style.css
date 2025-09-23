@@ -31,7 +31,7 @@ body {
     font-size: 18px;
     margin-right: 6px;
     background-color: #4b0808;
-    padding: 2px;
+    padding: 2px 4px;
     border-radius: 5px;
 }
 
@@ -127,6 +127,10 @@ body {
     border-radius: 8px;
 }
 
+.body-random-information .img {
+    flex: 1;
+}
+
 .body-quote {
     background-color: #e60000;
     padding: 100px 0;
@@ -178,7 +182,7 @@ body {
     min-width: 108px;
     padding: 6px 16px;
     background-color: #e60000;
-    border-color: #F9FAF8;
+    border-color: #000;
     border-radius: 8px;
     border-style: solid;
     color: #000;
